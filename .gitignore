@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+*.a
+
+# Vim temporary files
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Cache
+.cache/
