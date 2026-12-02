@@ -32,8 +32,8 @@ Symulator raycastingu 2.5D działający bezpośrednio na mikrokontrolerze STM32H
 
 ### Etap 1 — Rozruch bare-metal (`v0.1.0`)
 
-- [ ] Analiza mapy pamięci STM32H755.
-- [ ] Implementacja własnego skryptu linkera.
+- [x] Analiza mapy pamięci STM32H755.
+- [x] Implementacja własnego skryptu linkera.
 - [ ] Implementacja kodu startowego Cortex-M7 (`startup.s`).
 - [ ] Przygotowanie tablicy wektorów i `Reset_Handler`.
 - [ ] Inicjalizacja stosu oraz sekcji `.data` i `.bss`.
