@@ -25,8 +25,8 @@ Symulator raycastingu 2.5D działający bezpośrednio na mikrokontrolerze STM32H
 - [x] Przygotowanie środowiska Vim.
 - [x] Utworzenie struktury katalogów projektu.
 - [x] Konfiguracja repozytorium GitHub i pliku `.gitignore`.
-- [ ] Przygotowanie Makefile oraz konfiguracji OpenOCD.
-- [ ] Sprawdzenie komunikacji z mikrokontrolerem przez ST-LINK.
+- [x] Przygotowanie Makefile oraz konfiguracji OpenOCD.
+- [x] Sprawdzenie komunikacji z mikrokontrolerem przez ST-LINK.
 
 **Rezultat:** środowisko gotowe do kompilacji, programowania i debugowania mikrokontrolera.
 
