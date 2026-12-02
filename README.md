@@ -21,10 +21,10 @@ Symulator raycastingu 2.5D działający bezpośrednio na mikrokontrolerze STM32H
 
 ### Etap 0 — Przygotowanie środowiska (`v0.0.1`)
 
-- [ ] Instalacja ARM GNU Toolchain, OpenOCD, GDB i ST-LINK Tools.
-- [ ] Przygotowanie środowiska Vim.
-- [ ] Utworzenie struktury katalogów projektu.
-- [ ] Konfiguracja repozytorium GitHub i pliku `.gitignore`.
+- [x] Instalacja ARM GNU Toolchain, OpenOCD, GDB i ST-LINK Tools.
+- [x] Przygotowanie środowiska Vim.
+- [x] Utworzenie struktury katalogów projektu.
+- [x] Konfiguracja repozytorium GitHub i pliku `.gitignore`.
 - [ ] Przygotowanie Makefile oraz konfiguracji OpenOCD.
 - [ ] Sprawdzenie komunikacji z mikrokontrolerem przez ST-LINK.
 
