@@ -34,11 +34,11 @@ Symulator raycastingu 2.5D działający bezpośrednio na mikrokontrolerze STM32H
 
 - [x] Analiza mapy pamięci STM32H755.
 - [x] Implementacja własnego skryptu linkera.
-- [ ] Implementacja kodu startowego Cortex-M7 (`startup.s`).
-- [ ] Przygotowanie tablicy wektorów i `Reset_Handler`.
-- [ ] Inicjalizacja stosu oraz sekcji `.data` i `.bss`.
-- [ ] Przekazanie sterowania do funkcji `main()`.
-- [ ] Implementacja podstawowego `HardFault_Handler`.
+- [x] Implementacja kodu startowego Cortex-M7 (`startup.s`).
+- [x] Przygotowanie tablicy wektorów i `Reset_Handler`.
+- [x] Inicjalizacja stosu oraz sekcji `.data` i `.bss`.
+- [x] Przekazanie sterowania do funkcji `main()`.
+- [x] Implementacja podstawowego `HardFault_Handler`.
 - [ ] Zapewnienie, że Cortex-M4 nie zakłóca pracy Cortex-M7.
 - [ ] Bezpośrednia konfiguracja GPIO i uruchomienie diody LED.
 
