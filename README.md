@@ -39,8 +39,8 @@ Symulator raycastingu 2.5D działający bezpośrednio na mikrokontrolerze STM32H
 - [x] Inicjalizacja stosu oraz sekcji `.data` i `.bss`.
 - [x] Przekazanie sterowania do funkcji `main()`.
 - [x] Implementacja podstawowego `HardFault_Handler`.
-- [ ] Zapewnienie, że Cortex-M4 nie zakłóca pracy Cortex-M7.
-- [ ] Bezpośrednia konfiguracja GPIO i uruchomienie diody LED.
+- [x] Zapewnienie, że Cortex-M4 nie zakłóca pracy Cortex-M7.
+- [x] Bezpośrednia konfiguracja GPIO i uruchomienie diody LED.
 
 **Rezultat:** pierwszy działający program bare-metal bez bibliotek sprzętowych.
 
