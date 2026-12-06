@@ -45,7 +45,9 @@ LDFLAGS   := $(CPU) \
              -Wl,--gc-sections,--build-id=none,-Map=$(BUILD)/$(TARGET).map
 
 # Source files
-C_SRC     := kernel/main.c
+C_SRC     := kernel/main.c \
+			 drviers/rcc.c \
+			 drivers/gpio.c
 ASM_SRC   := arch/startup.s
 
 # Object files
