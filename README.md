@@ -46,7 +46,7 @@ Symulator raycastingu 2.5D działający bezpośrednio na mikrokontrolerze STM32H
 
 ### Etap 2 — Podstawowe sterowniki sprzętowe (`v0.2.0`)
 
-- [ ] Przygotowanie własnych definicji rejestrów i masek bitowych.
+- [x] Przygotowanie własnych definicji rejestrów i masek bitowych.
 - [ ] Implementacja sterownika RCC i konfiguracja zegarów.
 - [ ] Konfiguracja PWR i opóźnień pamięci Flash.
 - [ ] Implementacja sterowników GPIO oraz UART.
